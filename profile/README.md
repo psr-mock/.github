@@ -1,3 +1,6 @@
+> [!NOTE]
+> PSR Mock is in maintenance mode. It receives security fixes and compatibility updates only, and is being replaced by [psr-components](https://github.com/psr-components/psr-components). Issues and outside pull requests are closed. To report a vulnerability, see the [security policy](https://github.com/psr-mock/.github/blob/main/SECURITY.md).
+
 **Lightweight mocking libraries for PSR implementations, tailor-made to help you create test suites that are easier to write and maintain.**
 
 Each of these libraries provide a mock of a particular PHP-FIG PSR implementation. The suite currently offers [PSR-18 HTTP Clients](https://github.com/psr-mock/http-client-implementation), [PSR-17 HTTP Factories](https://github.com/psr-mock/http-factory-implementation) and [PSR-7 HTTP Message](https://github.com/psr-mock/http-message-implementation) implementations, with more on the way.
