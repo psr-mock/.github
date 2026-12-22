@@ -4,12 +4,20 @@ PSR Mock is in maintenance mode. Its packages receive security fixes and the cha
 
 ## Supported versions
 
-The latest release of each package receives security fixes:
+| Version | PHP | Security fixes |
+| --- | --- | --- |
+| 1.2.x | 8.5 and later | Yes |
+| 1.1.x | 8.2 to 8.4 | Yes |
+| 1.0.x and earlier | 8.1 | No |
+
+This applies to each package:
 
 - [psr-mock/http](https://github.com/psr-mock/http)
 - [psr-mock/http-client-implementation](https://github.com/psr-mock/http-client-implementation)
 - [psr-mock/http-factory-implementation](https://github.com/psr-mock/http-factory-implementation)
 - [psr-mock/http-message-implementation](https://github.com/psr-mock/http-message-implementation)
+
+1.1.x is the last line that runs on PHP 8.2 to 8.4. On PHP 8.5 or later, use 1.2.x.
 
 ## Reporting a vulnerability
 
